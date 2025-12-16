@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог услуг</title>
+  <meta name="description" content="Современный сайт-каталог для бизнеса">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<a
+  href="https://wa.me/77001234567"
+  class="whatsapp-float"
+  target="_blank"
+  aria-label="Написать в WhatsApp"
+>
+  💬
+</a>
+
+<header class="header">
+  <div class="container header-content">
+
+    <div class="logo">BrandName</div>
+
+    <nav class="nav">
+      <a href="#catalog" class="active">Каталог</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+<div class="header-actions">
+  <button
+    id="themeToggle"
+    class="theme-toggle"
+    aria-label="Сменить тему"
+  >
+    <span class="theme-icon">🌙</span>
+  </button>
+
+  <button
+    id="menuToggle"
+    class="menu-toggle"
+    aria-label="Открыть меню"
+  >
+    ☰
+  </button>
+</div>
+
+  </div>
+</header>
+
+<div id="mobileMenu" class="mobile-menu">
+  <a href="#catalog">Каталог</a>
+  <a href="#contacts">Контакты</a>
+</div>
+
+
+<section class="hero">
+  <div class="container hero-content">
+    <h1>Современный сайт для вашего бизнеса</h1>
+    <p>Каталог услуг с заявками и быстрым контактом</p>
+    <div class="hero-actions">
+      <a href="#catalog" class="btn primary">Смотреть услуги</a>
+      <a href="#contacts" class="btn ghost">Связаться</a>
+    </div>
+  </div>
+</section>
+
+<section id="catalog" class="catalog">
+  <div class="container">
+    <h2 class="section-title">Наши услуги</h2>
+    <div id="catalogGrid" class="catalog-grid"></div>
+  </div>
+</section>
+
+<section id="contacts" class="contacts">
+  <div class="container">
+    <h2 class="section-title">Контакты</h2>
+    <p class="contacts-text">
+      Напишите нам в WhatsApp или Telegram — ответим быстро
+    </p>
+<a
+  href="https://wa.me/77001234567"
+  class="btn whatsapp"
+  target="_blank"
+>
+  WhatsApp
+</a>
+
+<a
+  href="https://t.me/name"
+  class="btn telegram"
+  target="_blank"
+>
+  Telegram
+</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2025 BrandName</p>
+  </div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
